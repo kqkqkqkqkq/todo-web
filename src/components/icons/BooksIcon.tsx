@@ -1,0 +1,42 @@
+interface BooksIconProps {
+  size?: number;
+  color?: string;
+  className?: string;
+}
+
+export default function BooksIcon({
+  size = 48,
+  color = "currentColor",
+  className = "",
+}: BooksIconProps) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 48 48"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+    >
+      <path
+        d="M29.715 34.2825V32.0025H27.435V34.2825H16.005V32.0025H13.725V25.1475H16.005V22.8525H27.435V25.1475H29.715V22.8525H45.72V25.1475H48V20.5725H38.865V18.3H36.585V20.58H22.86V18.3H20.58V16.005H22.86V13.7175H36.585V15.9975H38.865V9.15H36.585V11.43H22.86V9.15H20.58V11.43H2.295V13.725H0V20.58H2.295V22.86H4.575V25.155H6.87V22.86H11.43V25.155H9.15V32.01H11.43V34.29H6.87V32.01H4.575V34.29H2.295V36.585H0V43.44H2.295V45.72H48V41.145H45.72V43.44H27.435V41.145H25.155V38.865H27.435V36.585H45.72V38.865H48V32.01H45.72V34.29L29.715 34.2825ZM9.15 18.3H4.575V16.005H9.15V18.3ZM20.58 38.865H18.3V41.145H20.58V43.44H18.3V41.145H16.005V38.865H18.3V36.585H20.58V38.865Z"
+        fill={color}
+      />
+      <path d="M45.72 25.1475H43.44V32.0025H45.72V25.1475Z" fill={color} />
+      <path d="M45.72 38.8575H29.715V41.1375H45.72V38.8575Z" fill={color} />
+      <path d="M41.145 29.7075H32.01V32.0025H41.145V29.7075Z" fill={color} />
+      <path d="M41.145 25.1475H32.01V27.4275H41.145V25.1475Z" fill={color} />
+      <path d="M36.585 15.9975H25.155V18.2925H36.585V15.9975Z" fill={color} />
+      <path d="M36.585 6.8625H25.155V9.1425H36.585V6.8625Z" fill={color} />
+      <path d="M27.435 25.1475H25.155V32.0025H27.435V25.1475Z" fill={color} />
+      <path d="M20.58 6.8625H18.3V9.1425H20.58V6.8625Z" fill={color} />
+      <path d="M9.15 6.8625H4.575V9.1425H9.15V6.8625Z" fill={color} />
+      <path
+        d="M20.58 4.5675V6.8625H22.86V4.5675H36.585V6.8625H38.865V2.2875H2.295V4.5675H20.58Z"
+        fill={color}
+      />
+      <path d="M4.575 25.1475H2.295V32.0025H4.575V25.1475Z" fill={color} />
+      <path d="M2.295 4.5675H0V11.4225H2.295V4.5675Z" fill={color} />
+    </svg>
+  );
+}

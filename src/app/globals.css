@@ -1,53 +1,3 @@
-/* @import "tailwindcss";
-@import "tw-animate-css";
-@tailwind base; 
-@tailwind components; 
-@tailwind utilities;
-
-@custom-variant dark (&:is(.dark *));
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-primary: var(--primary);
-  --color-card-foreground: var(--card-foreground);
-  --color-card: var(--card);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-}
-
-:root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --primary: oklch(80.619% 0.14293 182.868);
-  --primary-foreground: oklch(0.985 0 0);
-}
-
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --primary: oklch(51.852% 0.18333 26.439);
-  --primary-foreground: oklch(0.205 0 0);
-}
-
-@layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-
-  body {
-    @apply bg-background text-foreground max-w-screen;
-  }
-} */
-
 @import "tailwindcss";
 
 @theme inline {
@@ -60,7 +10,7 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
+  --background: oklch(98.212% 0.00011 271.152);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
@@ -76,13 +26,6 @@
   --primary: oklch(51.852% 0.18333 26.439);
   --primary-foreground: oklch(0.205 0 0);
 }
-
-/* @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-} */
 
 body {
   background: var(--background);
