@@ -2,33 +2,36 @@
 
 @theme inline {
   --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-primary: var(--primary);
-  --color-card-foreground: var(--card-foreground);
+  --color-onBackground: var(--onBackground);
+  --color-onCard: var(--onCard);
   --color-card: var(--card);
+  --color-primary: var(--primary);
+  --color-onPrimary: var(--onPrimary);
+  --color-error: var(--error);
 }
 
 :root {
-  --background: oklch(98.212% 0.00011 271.152);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --primary: oklch(80.619% 0.14293 182.868);
-  --primary-foreground: oklch(0.985 0 0);
+  --background: #F9F9F9;
+  --onBackground: #000000;
+  --card: #E0E0E0;
+  --onCard: #000000;
+  --primary: #E6FFB8;
+  --onPrimary: #000000;
+  --error: #AB2D25;
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --primary: oklch(51.852% 0.18333 26.439);
-  --primary-foreground: oklch(0.205 0 0);
+  --background: #191919;
+  --onBackground: #DADADA;
+  --card: #242424;
+  --onCard: #DADADA;
+  --primary: #E6FFB8;
+  --onPrimary: #000000;
+  --error: #AB2D25;
 }
 
 body {
   background: var(--background);
-  color: var(--foreground);
+  color: var(--primary);
   font-family: Arial, Helvetica, sans-serif;
 }
