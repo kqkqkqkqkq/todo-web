@@ -1,8 +1,4 @@
-export default function EditIcon({
-  className = "w-6 h-6",
-  color = "currentColor",
-  ...props
-}) {
+export default function EditIcon({ className = 'w-6 h-6', color = 'currentColor' }) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"

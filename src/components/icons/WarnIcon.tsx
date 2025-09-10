@@ -1,4 +1,4 @@
-export default function WarnIcon({ className = "w-6 h-6", ...props }) {
+export default function WarnIcon({ className = '' }) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -6,6 +6,7 @@ export default function WarnIcon({ className = "w-6 h-6", ...props }) {
       height="32"
       viewBox="0 0 48 48"
       fill="none"
+      className={className}
     >
       <path d="M28 22V28H26V34H22V28H20V22H28Z" fill="#AB2D25" />
       <path d="M26 36H22V40H26V36Z" fill="#AB2D25" />

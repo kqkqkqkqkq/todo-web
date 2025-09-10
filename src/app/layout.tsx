@@ -1,15 +1,15 @@
-import type { Metadata } from "next";
-import localFont from "next/font/local";
-import "./globals.css";
-import { ThemeProvider } from "./_components/providers/theme-provider";
+import type { Metadata } from 'next';
+import localFont from 'next/font/local';
+import './globals.css';
+import { ThemeProvider } from './_components/providers/theme-provider';
 
 const featureMono = localFont({
-  src: "./FeatureMono.ttf",
+  src: './FeatureMono.ttf',
 });
 
 export const metadata: Metadata = {
-  title: "To Do",
-  description: "Todo application",
+  title: 'To Do',
+  description: 'Todo application',
 };
 
 export default function RootLayout({
@@ -20,12 +20,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={`${featureMono.className}`}>
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="dark"
-          enableSystem
-          disableTransitionOnChange
-        >
+        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
           {children}
         </ThemeProvider>
       </body>

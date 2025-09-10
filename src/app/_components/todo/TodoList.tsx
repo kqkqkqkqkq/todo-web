@@ -1,21 +1,21 @@
-"use client"
+'use client';
 
-import { fetchTodos } from "@/data/todos/fetchTodos";
-import TodoCard from "./TodoCard";
-import TodoCreateButton from "./TodoCreateButton";
-import { useEffect, useState } from "react";
-import { Todo } from "@/schemas/todo";
+import { fetchTodos } from '@/data/todos/fetchTodos';
+import TodoCard from './TodoCard';
+import TodoCreateButton from './TodoCreateButton';
+import { useEffect, useState } from 'react';
+import { Todo } from '@/schemas/todo';
 
 export default function TodoList() {
   const [todos, setTodos] = useState<Todo[]>([]);
 
   useEffect(() => {
     fetchTodos().then(({ status, data }) => {
-      if (status === "success" && data) setTodos(data);
+      if (status === 'success' && data) setTodos(data);
     });
   }, []);
 
-  const handleDelete = (id: number) => {
+  const handleDelete = (id: string) => {
     setTodos((prev) => prev.filter((t) => t.id !== id));
   };
 

@@ -1,19 +1,18 @@
-"use client";
+'use client';
 
-import BookmarkFilledIcon from "@/components/icons/BookmarkFilledIcon";
-import TrashIcon from "@/components/icons/TrashIcon";
-import WarnIcon from "@/components/icons/WarnIcon";
-import Checkbox from "@/components/ui/checkbox";
-import IconButton from "@/components/ui/icon-button";
-import { deleteTodo } from "@/data/todos/deleteTodo";
-import { updateTodo } from "@/data/todos/updateTodo";
-import { Todo } from "@/schemas/todo";
-import Link from "next/link";
-import { useState } from "react";
+import TrashIcon from '@/components/icons/TrashIcon';
+import WarnIcon from '@/components/icons/WarnIcon';
+import Checkbox from '@/components/ui/checkbox';
+import IconButton from '@/components/ui/icon-button';
+import { deleteTodo } from '@/data/todos/deleteTodo';
+import { updateTodo } from '@/data/todos/updateTodo';
+import { Todo } from '@/schemas/todo';
+import Link from 'next/link';
+import { useState } from 'react';
 
 interface TodoCardProps {
   todo: Todo;
-  onDelete: (id: number) => void;
+  onDelete: (id: string) => void;
 }
 
 export default function TodoCard({ todo, onDelete }: TodoCardProps) {
@@ -26,7 +25,7 @@ export default function TodoCard({ todo, onDelete }: TodoCardProps) {
 
     const { status, data } = await updateTodo(todo.id, updatedTodo);
 
-    if (status === "error" || !data) {
+    if (status === 'error' || !data) {
       setCurrentTodo(todo);
     }
   };
@@ -36,7 +35,7 @@ export default function TodoCard({ todo, onDelete }: TodoCardProps) {
   const handleClick = async () => {};
   const handleDelete = async () => {
     const { status } = await deleteTodo(todo.id);
-    if (status === "success" && onDelete) {
+    if (status === 'success' && onDelete) {
       onDelete(todo.id);
     }
   };
@@ -57,21 +56,14 @@ export default function TodoCard({ todo, onDelete }: TodoCardProps) {
         <Link href={`/todos/${todo.id}`} className="w-7/8">
           <p
             className={`font-medium truncate ${
-              currentTodo.isCompleted ? "line-through text-gray-500" : "text-onCard"
+              currentTodo.isCompleted ? 'line-through text-gray-500' : 'text-onCard'
             }`}
           >
-            {todo.title}
+            {todo.title !== '' ? todo.title : `Заметка ${todo.id}`}
           </p>
         </Link>
-        {/* <IconButton
-          icon={<BookmarkFilledIcon className="bg-red-600 w-5 h-5" />}
-          onClick={handleClick}
-        ></IconButton> */}
       </div>
-      <IconButton
-        icon={<TrashIcon className="w-8 h-8" />}
-        onClick={handleDelete}
-      />
+      <IconButton icon={<TrashIcon className="w-8 h-8" />} onClick={handleDelete} />
     </div>
   );
 }

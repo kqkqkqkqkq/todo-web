@@ -1,7 +1,4 @@
-export default function BookmarkFilledIcon({
-  className = "w-6 h-6",
-  ...props
-}) {
+export default function BookmarkFilledIcon({ className = 'w-6 h-6', ...props }) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"

@@ -6,8 +6,8 @@ interface BooksIconProps {
 
 export default function BooksIcon({
   size = 48,
-  color = "currentColor",
-  className = "",
+  color = 'currentColor',
+  className = '',
 }: BooksIconProps) {
   return (
     <svg

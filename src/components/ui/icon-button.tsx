@@ -1,4 +1,4 @@
-import { ReactElement } from "react";
+import { ReactElement } from 'react';
 
 interface IconButtonProps {
   icon: ReactElement;
@@ -6,11 +6,7 @@ interface IconButtonProps {
   className?: string;
 }
 
-export default function IconButton({
-  icon,
-  onClick,
-  className = "",
-}: IconButtonProps) {
+export default function IconButton({ icon, onClick, className = '' }: IconButtonProps) {
   return (
     <button
       onClick={onClick}

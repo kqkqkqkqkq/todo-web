@@ -1,4 +1,4 @@
-export default function BackIcon({ className = "w-6 h-6", color = "currentColor", ...props }) {
+export default function BackIcon({ className = 'w-6 h-6', color = 'currentColor', ...props }) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"

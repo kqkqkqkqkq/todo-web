@@ -1,17 +1,17 @@
-"use client";
+'use client';
 
-import { useState } from "react";
-import IconButton from "@/components/ui/icon-button";
-import EditIcon from "@/components/icons/EditIcon";
+import { useState } from 'react';
+import IconButton from '@/components/ui/icon-button';
+import EditIcon from '@/components/icons/EditIcon';
 
 interface EditableTextFieldProps {
-  className?: string,
+  className?: string;
   value: string;
   onSave?: (newValue: string) => void;
 }
 
 export default function EditableTextField({
-  className = "",
+  className = '',
   value,
   onSave,
 }: EditableTextFieldProps) {
@@ -28,9 +28,7 @@ export default function EditableTextField({
   return (
     <div
       className={`flex gap-2 border-2 justify-between ${
-        isEditing
-          ? "border-primary border-dashed animate-pulse transition"
-          : "border-onBackground"
+        isEditing ? 'border-primary border-dashed animate-pulse transition' : 'border-onBackground'
       } ${className}`}
     >
       <input
@@ -44,7 +42,7 @@ export default function EditableTextField({
         icon={
           <EditIcon
             color="var(--onBackground)"
-            className={isEditing ? "animate-pulse transition" : ""}
+            className={isEditing ? 'animate-pulse transition' : ''}
           />
         }
         onClick={toggleEdit}

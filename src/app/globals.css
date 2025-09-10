@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @theme inline {
   --color-background: var(--background);
@@ -11,23 +11,23 @@
 }
 
 :root {
-  --background: #F9F9F9;
+  --background: #f9f9f9;
   --onBackground: #000000;
-  --card: #E0E0E0;
+  --card: #e0e0e0;
   --onCard: #000000;
-  --primary: #769A2E;
+  --primary: #769a2e;
   --onPrimary: #000000;
-  --error: #AB2D25;
+  --error: #ab2d25;
 }
 
 .dark {
   --background: #191919;
-  --onBackground: #DADADA;
+  --onBackground: #dadada;
   --card: #242424;
-  --onCard: #DADADA;
-  --primary: #E6FFB8;
+  --onCard: #dadada;
+  --primary: #e6ffb8;
   --onPrimary: #000000;
-  --error: #AB2D25;
+  --error: #ab2d25;
 }
 
 body {
