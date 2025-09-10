@@ -7,8 +7,8 @@ export default function TodoCreateButton() {
     <div className="flex justify-center">
       <button
         onClick={createTodo}
-        className="bg-card py-2 transition w-4/5 flex justify-center items-center 
-        gap-2 border-2 border-onCard cursor-pointer font-medium truncate text-onCard"
+        className="bg-primary py-2 transition w-4/5 flex justify-center items-center 
+        gap-2 border-2 border-onCard cursor-pointer font-medium truncate text-onPrimary"
       >
         Create ToDo +
       </button>

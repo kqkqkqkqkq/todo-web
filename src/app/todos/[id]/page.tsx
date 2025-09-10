@@ -1,6 +1,6 @@
 import Header from "@/app/_components/header/Header";
-import BackIcon from "@/components/icons/BackIcon";
 import { fetchTodo } from "@/data/todos/fetchTodo";
+import TodoDetailContent from "./_components/TodoDetailContent";
 
 export default async function TodoDetail(props: PageProps<"/todos/[id]">) {
   const params = await props.params;
@@ -15,8 +15,7 @@ export default async function TodoDetail(props: PageProps<"/todos/[id]">) {
     <main>
       <div>
         <Header />
-        <p>{todo?.id}</p>
-        <BackIcon></BackIcon>
+        <TodoDetailContent todo={todo} />
       </div>
     </main>
   );
